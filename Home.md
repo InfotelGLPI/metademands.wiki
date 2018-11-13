@@ -3,7 +3,7 @@
 Besoin initial
 ==============
 
-Beaucoup d'utilsiateurs de GLPI souhaitent mettre en place des demandes standards, donc des formulaires personnalisés afin de créer des tickets multiples (affectés à X groupes différents).
+Beaucoup d’utilisateurs de GLPI souhaitent mettre en place des demandes standards, donc des formulaires personnalisés afin de créer des tickets multiples (affectés à X groupes différents).
 
 La création d’une méta-demande doit générer un ticket contenant les informations provenant du wizard et y lier des tickets liés si besoin.
 
@@ -246,7 +246,7 @@ Configuration du plugin
 
 ![](https://raw.githubusercontent.com/InfotelGLPI/metademands/master/wiki/3e12202fb053452c6555d04e7c27f249.png)
 
-Le plugin peut être configuré en cliquant sur l’icone
+Le plugin peut être configuré en cliquant sur l’icône
 
 ![](https://raw.githubusercontent.com/InfotelGLPI/metademands/master/wiki/8ac353c6c38c03bea53384f481ada295.png)
 
