@@ -71,6 +71,9 @@ Exemple :
 - **Icône** : Cette option permet de choisir l'icône lié à la métademandes (librairie https://fontawesome.com/).
 - **Utiliser comme panier** : Permet de créer plusieurs métademandes dans une seule demande (mode panier).
 - **Nécessite la validation pour créer les tickets enfants** : Ajoute une étape intermédiaire de validation du ticket père pour le lancement de la création des tickets enfants associés.
+- **Masquer les valeurs "Non" des champs Oui/Non dans les tickets** : Permet d'envoyer dans les tickets créés et dans le PDF, uniquement les blocs ayant des valeurs et les valeurs Oui des champs du type Oui/Non.
+- **Couleur de l'arrière plan** : Permet de définir une couleur sur l'arrière plan du formulaire.
+- **Couleur du titre** : Permet de définir une couleur du titre du formulaire.
 
 > Si le plugin Service Catalog est installé, lors de la sélection d'une catégorie dans le catalogue de service, l'utilisateur sera automatiquement redirigé vers la métademande correspondante.
 {.is-info}
