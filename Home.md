@@ -293,6 +293,6 @@ Cette option permet d'envoyer dans les tickets enfants générés la description
 
 - **Montrer la liste des méta-demande dans le plugin ServiceCatalog**
 
-Cette option permet d'afficher dans le plugin Service Catalog la liste des méta-demandes disponibles.
+Cette option permet d'afficher dans le plugin [Service Catalog](https://github.com/InfotelGLPI/servicecatalog) la liste des méta-demandes disponibles.
 
 ![](https://raw.githubusercontent.com/InfotelGLPI/metademands/master/wiki/servicecatalog.png)
