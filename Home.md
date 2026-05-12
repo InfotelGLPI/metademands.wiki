@@ -1,5 +1,5 @@
 
-[Documentation (FR)](public/docs/guide_utilisateur_metademands_fr.md) | [Documentation (EN)](public/docs/guide_utilisateur_metademands_en.md)
+[Documentation (FR)](https://github.com/InfotelGLPI/metademands/blob/master/public/docs/guide_utilisateur_metademands_fr.md) | [Documentation (EN)](https://github.com/InfotelGLPI/metademands/blob/master/public/docs/guide_utilisateur_metademands_en.md)
 
 
 # Besoin initial
