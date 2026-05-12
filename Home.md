@@ -1,3 +1,7 @@
+
+[Documentation (FR)](public/docs/guide_utilisateur_metademands_fr.md) | [Documentation (EN)](public/docs/guide_utilisateur_metademands_en.md)
+
+
 # Besoin initial
 
 Beaucoup de clients souhaitent mettre en place des demandes standards, donc des formulaires personnalisés afin de créer des tickets multiples (affectés à X groupes différents).
